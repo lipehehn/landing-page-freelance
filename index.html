@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevCraft | Soluções em Desenvolvimento Web</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  /*Cabeçalho*/
+  <header class="header">
+    <div class="container">
+      <a href="#" class="logo">DevCraft<span>.</span></a>
+      <nav class="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  /*Hero Section*/
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Sua ideia transformada em código de alta performance</h1>
+      <p>Desenvolvimento web full-stack sob medida para alavancar seu negócio. Soluções rápidas, modernas e escaláveis.</p>
+      <button class="btn btn-primary" id="btnCta">Inscreva-se / Orçamento</button>
+    </div>
+  </section>
+
+  /*Sobre e Contato*/
+  <section class="section-container" id="sobre">
+    <div class="container grid">
+      
+      /*Sobre*/
+      <div class="about-card">
+        <h2>Sobre o Serviço</h2>
+        <p>Especialista em desenvolvimento web, criando desde landing pages de alta conversão até sistemas web complexos. Foco em experiência do usuário, SEO e código limpo.</p>
+        <ul class="features-list">
+          <li>✔ Sites Responsivos e Rápidos</li>
+          <li>✔ Integração com APIs e Bancos de Dados</li>
+          <li>✔ Arquitetura Moderna e Segura</li>
+        </ul>
+      </div>
+
+      /*Formulário de Contato + ViaCEP*/
+      <div class="contact-card" id="contato">
+        <h2>Entre em Contato</h2>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" required placeholder="Seu nome">
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" required placeholder="seu@email.com">
+          </div>
+
+          /*Integração ViaCEP*/
+          <div class="form-row">
+            <div class="form-group cep-group">
+              <label for="cep">CEP</label>
+              <input type="text" id="cep" maxlength="8" placeholder="99999999" required>
+            </div>
+            <div class="form-group city-group">
+              <label for="cidade">Cidade/UF</label>
+              <input type="text" id="cidade" readonly placeholder="Auto-preenchido">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" rows="4" required placeholder="Descreva brevemente seu projeto..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-submit">Enviar Mensagem</button>
+        </form>
+
+        <div id="feedbackMessage" class="feedback-message hidden"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 DevCraft Freelancing. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
